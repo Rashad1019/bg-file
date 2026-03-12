@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Caseloads to Compliance | Robert Mitchell</title>
+  <meta name="description" content="Operational Effects of the Dwayne B. Consent Decree on Foster Care Casework in Wayne County, Michigan — A Workforce and Compliance Analysis by Robert Mitchell." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">⚖️</span>
+        <span>Caseloads to Compliance</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#challenges">Challenges</a></li>
+        <li><a href="#workload">Workload</a></li>
+        <li><a href="#wayne-county">Wayne County</a></li>
+        <li><a href="#policy">Policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero-bg">
+      <div class="particle" style="--x:10%;--y:20%;--s:120px;--d:6s"></div>
+      <div class="particle" style="--x:75%;--y:60%;--s:200px;--d:9s"></div>
+      <div class="particle" style="--x:50%;--y:85%;--s:90px;--d:7s"></div>
+      <div class="particle" style="--x:30%;--y:50%;--s:150px;--d:11s"></div>
+      <div class="particle" style="--x:88%;--y:25%;--s:70px;--d:8s"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag">Workforce &amp; Compliance Analysis</span>
+      <h1>From Caseloads<br><span class="gradient-text">to Compliance</span></h1>
+      <p class="hero-sub">Operational Effects of the Dwayne B. Consent Decree on Foster Care Casework in Wayne County, Michigan</p>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <span class="stat-num">15</span>
+          <span class="stat-label">Case Benchmark</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">60+</span>
+          <span class="stat-label">Hours/Week</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">$100K</span>
+          <span class="stat-label">Turnover Cost</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Days/yr in KPI Meetings</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#overview" class="btn-primary">Read the Analysis</a>
+        <a href="#contact" class="btn-ghost">Contact Author</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </header>
+
+  <!-- TABS NAV -->
+  <div class="tabs-wrapper" id="tabs-wrapper">
+    <div class="tabs-inner">
+      <button class="tab active" data-target="overview">📋 Overview</button>
+      <button class="tab" data-target="background">📜 Background</button>
+      <button class="tab" data-target="challenges">⚠️ Challenges</button>
+      <button class="tab" data-target="workload">🕐 Workload</button>
+      <button class="tab" data-target="wayne-county">🏙️ Wayne County</button>
+      <button class="tab" data-target="policy">📣 Policy</button>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ── SECTION 1: OVERVIEW ── -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Executive Summary</span>
+          <h2>A System Under Strain</h2>
+          <p class="section-lead">Following the federal settlement in <em>Dwayne B. v. Granholm</em>, Michigan implemented landmark reforms to protect children in foster care — but the compliance machinery built to track those reforms has quietly expanded the burden on frontline workers.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card card--accent">
+            <div class="card-icon">📋</div>
+            <h3>Caseload Benchmarks</h3>
+            <p>The decree set a benchmark of ~15 children per worker. But each case now demands documentation, court prep, service coordination, and compliance reporting far beyond the original model's assumptions.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🏥</div>
+            <h3>Medical &amp; Mental Health</h3>
+            <p>Workers are required to track and document medical exams, mental health services, medication records, and appointment scheduling — tasks once handled by specialized roles.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📊</div>
+            <h3>Data &amp; Reporting</h3>
+            <p>MDHHS must regularly report caseload size, visit rates, placement stability, health services, and permanency timelines to federal monitors through the MiSACWIS system.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔄</div>
+            <h3>Permanency Planning</h3>
+            <p>Court reporting requirements and permanency timelines significantly increase preparation and legal coordination workload for every active case.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Foster Home Oversight</h3>
+            <p>Expanded licensing reviews, criminal background checks, monitoring of relative placements, and placement stability tracking add layers of administrative responsibility.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👨‍👩‍👧</div>
+            <h3>Parent Engagement</h3>
+            <p>Parent visit requirements, visitation monitoring, and multiple contact metrics increase scheduling complexity and documentation workload for each family.</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-icon">💡</div>
+          <div>
+            <strong>Key Finding:</strong> The functional workload per case may now exceed the assumptions used when caseload benchmarks were originally established — putting workforce sustainability at risk even when official limits are maintained.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: BACKGROUND ── -->
+    <section class="section section--alt" id="background">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The Consent Decree</span>
+          <h2>Background &amp; Reform Areas</h2>
+          <p class="section-lead">The consent decree originated from a 2006 federal class-action lawsuit alleging systemic failures within Michigan's foster care system.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker">2006</div>
+            <div class="timeline-body">
+              <h4>Federal Lawsuit Filed</h4>
+              <p>Children's Rights filed a federal class-action lawsuit alleging systemic failures including abuse in custody, high placement instability, extremely high worker caseloads, and inadequate medical oversight.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">2008</div>
+            <div class="timeline-body">
+              <h4>Settlement &amp; Federal Oversight</h4>
+              <p>Michigan entered into a settlement agreement placing the child welfare system under long-term federal oversight. The decree required reforms to improve safety, accountability, and permanency outcomes.</p>
+            </div>
+          </div>
+          <div class="timeline-item timeline-item--highlight">
+            <div class="timeline-marker">Now</div>
+            <div class="timeline-body">
+              <h4>Compliance Burden Has Expanded</h4>
+              <p>What began as essential reforms has evolved into a broad compliance apparatus. The administrative responsibilities attached to each case have grown significantly, yet caseload benchmarks have largely remained unchanged.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Major Reform Areas</h3>
+        <div class="reform-grid">
+          <div class="reform-card">
+            <span class="reform-num">01</span>
+            <h4>Caseload Limits</h4>
+            <p>~15 children per worker to reduce burnout, improve monitoring, and allow more family engagement time.</p>
+          </div>
+          <div class="reform-card">
+            <span class="reform-num">02</span>
+            <h4>Worker–Child Contact</h4>
+            <p>Regular face-to-face visits with documentation verifying each visit occurred — ensuring consistent safety monitoring.</p>
+          </div>
+          <div class="reform-card">
+            <span class="reform-num">03</span>
+            <h4>Foster Home Oversight</h4>
+            <p>Expanded licensing reviews, criminal background checks, relative placement monitoring, and stability tracking.</p>
+          </div>
+          <div class="reform-card">
+            <span class="reform-num">04</span>
+            <h4>Medical &amp; Mental Health</h4>
+            <p>Improved monitoring of health services including medical exams, mental health services, and case plan documentation.</p>
+          </div>
+          <div class="reform-card">
+            <span class="reform-num">05</span>
+            <h4>Data Tracking &amp; Reporting</h4>
+            <p>Regular performance data reporting to court monitors covering caseload, visits, placements, health services, and timelines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: CHALLENGES ── -->
+    <section class="section" id="challenges">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Operational Challenges</span>
+          <h2>Where the System Is Straining</h2>
+          <p class="section-lead">Several operational developments have expanded administrative responsibilities beyond original caseload assumptions.</p>
+        </div>
+
+        <div class="challenge-grid">
+          <div class="challenge-block">
+            <div class="challenge-icon">🖥️</div>
+            <h3>MiSACWIS Data Entry</h3>
+            <p>The statewide case management system has become a central compliance tool. Workers now document case contacts, health information, service coordination, placement info, and permanency activities across an ever-expanding set of data fields.</p>
+            <div class="challenge-quote">"Tasks once handled by support staff are now frequently completed by foster care workers themselves."</div>
+          </div>
+          <div class="challenge-block">
+            <div class="challenge-icon">📈</div>
+            <h3>KPI Monitoring Meetings</h3>
+            <p>Internal Key Performance Indicator monitoring systems require workers to attend regular meetings and maintain tracking spreadsheets covering visits, medical appointments, service plan completion, and psychotropic medication documentation.</p>
+            <div class="highlight-stat">~2–3 hrs/week in KPI meetings = <strong>12 full workdays/year</strong></div>
+          </div>
+          <div class="challenge-block">
+            <div class="challenge-icon">🎓</div>
+            <h3>Mandatory Training</h3>
+            <p>At least <strong>32 hours</strong> of mandatory professional training per year — plus agency and compliance trainings — are required to maintain professional standards. These are generally not reflected in caseload workload calculations.</p>
+          </div>
+          <div class="challenge-block">
+            <div class="challenge-icon">🌐</div>
+            <h3>System Coordination Network</h3>
+            <p>A single child in foster care may involve coordination with foster parents, biological parents, therapists, school personnel, medical providers, attorneys, guardians ad litem, licensing staff, and placement workers.</p>
+            <div class="highlight-stat">15 children = coordination with <strong>50–80 individuals</strong></div>
+          </div>
+        </div>
+
+        <!-- Structural Impact Table -->
+        <h3 class="sub-heading">Structural Impact vs. Recommended Adjustments</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Consent Decree Goal</th>
+                <th>MDHHS Implementation</th>
+                <th>Operational Impact</th>
+                <th>Recommended Adjustment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Reduce caseloads for better child safety monitoring</td>
+                <td>~15 children per worker benchmark</td>
+                <td>Each case now requires documentation, court prep, service coordination, and compliance reporting</td>
+                <td>Adjust targets to 8–10 children or implement weighted caseload systems</td>
+              </tr>
+              <tr>
+                <td>Increase child safety oversight</td>
+                <td>Monthly worker–child visits and documentation</td>
+                <td>Increased scheduling, travel, and documentation workload</td>
+                <td>Introduce mobile documentation tools</td>
+              </tr>
+              <tr>
+                <td>Strengthen parent engagement</td>
+                <td>Parent visit requirements and visitation monitoring</td>
+                <td>Multiple visit metrics increase scheduling complexity</td>
+                <td>Combine visit documentation and streamline reporting</td>
+              </tr>
+              <tr>
+                <td>Improve service planning</td>
+                <td>Supervisory approvals and structured service plans</td>
+                <td>Additional administrative layers increase workload</td>
+                <td>Introduce automated workflow approvals</td>
+              </tr>
+              <tr>
+                <td>Ensure medical and mental health care</td>
+                <td>Tracking of medical exams and services</td>
+                <td>Workers coordinate appointments, transportation, and documentation</td>
+                <td>Assign medical coordination staff</td>
+              </tr>
+              <tr>
+                <td>Improve permanency outcomes</td>
+                <td>Court reporting requirements and planning timelines</td>
+                <td>Court preparation and legal coordination significantly increase workload</td>
+                <td>Expand court liaison or legal support staff</td>
+              </tr>
+              <tr>
+                <td>Improve placement stability</td>
+                <td>Foster home monitoring and placement tracking</td>
+                <td>Workers spend significant time coordinating placements</td>
+                <td>Expand placement support teams</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: WORKLOAD ── -->
+    <section class="section section--alt" id="workload">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Workload Analysis</span>
+          <h2>Where a Foster Care Worker's Time Goes</h2>
+          <p class="section-lead">A 15-case caseload can functionally equal a 60-hour workweek when all required responsibilities are fully accounted for.</p>
+        </div>
+
+        <!-- Monthly Hours -->
+        <h3 class="sub-heading">Monthly Workload Breakdown</h3>
+        <div class="workload-bars">
+          <div class="bar-row">
+            <span class="bar-label">Case Documentation (MiSACWIS)</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:82%;--color:#6366f1">20–25 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Direct Work with Children</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:62%;--color:#8b5cf6">15–20 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Travel</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:62%;--color:#a78bfa">15–20 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Parent Engagement</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:47%;--color:#3b82f6">10–15 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Service Coordination</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:47%;--color:#0ea5e9">10–15 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Court Preparation</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:47%;--color:#06b6d4">10–15 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Compliance Reporting</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:47%;--color:#10b981">10–15 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">KPI Meetings</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:43%;--color:#f59e0b">12–14 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Training &amp; Administrative</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:25%;--color:#ef4444">6–8 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Medical Coordination</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:20%;--color:#f97316">5–8 hrs</div></div>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Placement Coordination</span>
+            <div class="bar-track"><div class="bar-fill" style="--pct:20%;--color:#ec4899">5–8 hrs</div></div>
+          </div>
+        </div>
+        <div class="workload-total">
+          Estimated Monthly Workload: <strong>122 – 162 hours</strong>
+          <span class="workload-note">Excludes crisis situations, emergency placements &amp; unexpected court developments</span>
+        </div>
+
+        <!-- Weekly Hours Table -->
+        <h3 class="sub-heading" style="margin-top:3rem;">15-Case Caseload = A 60-Hour Workweek</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Task Category</th>
+                <th>Estimated Weekly Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Child visits</td><td>4–5</td></tr>
+              <tr><td>Parent contact and visitation coordination</td><td>4–6</td></tr>
+              <tr><td>Court preparation and hearings</td><td>4–6</td></tr>
+              <tr><td>Travel</td><td>4–6</td></tr>
+              <tr><td>Service coordination</td><td>3–5</td></tr>
+              <tr><td>Documentation (MiSACWIS)</td><td><strong>8–10</strong></td></tr>
+              <tr><td>Compliance reporting</td><td>4–6</td></tr>
+              <tr><td>KPI meetings and reporting</td><td>2–3</td></tr>
+              <tr><td>Medical coordination</td><td>2–3</td></tr>
+              <tr><td>Placement coordination</td><td>2–3</td></tr>
+              <tr><td>Administrative communication</td><td>4–5</td></tr>
+              <tr class="table-total"><td>Estimated weekly workload</td><td><strong>41–58 hours</strong><br><small>(can exceed 60 with unexpected events)</small></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Turnover Cost -->
+        <h3 class="sub-heading" style="margin-top:3rem;">Cost of Worker Turnover</h3>
+        <div class="cost-grid">
+          <div class="cost-card">
+            <div class="cost-icon">📣</div>
+            <h4>Recruitment &amp; Hiring</h4>
+            <p>Advertising, screening, interviewing, and onboarding</p>
+            <div class="cost-amount">$8,000 – $15,000</div>
+            <small>per hire</small>
+          </div>
+          <div class="cost-card">
+            <div class="cost-icon">📚</div>
+            <h4>Training &amp; Certification</h4>
+            <p>Months of formal training, supervision, and reduced caseloads during onboarding</p>
+            <div class="cost-amount">$25,000 – $40,000</div>
+            <small>per new worker</small>
+          </div>
+          <div class="cost-card">
+            <div class="cost-icon">📉</div>
+            <h4>Lost Productivity</h4>
+            <p>6–12 months to reach full productivity, with supervisors absorbing extra cases</p>
+            <div class="cost-amount">$30,000 – $50,000</div>
+            <small>productivity loss</small>
+          </div>
+          <div class="cost-card cost-card--total">
+            <div class="cost-icon">💸</div>
+            <h4>Total Replacement Cost</h4>
+            <p>Estimated total cost of replacing a single foster care worker</p>
+            <div class="cost-amount">$60,000 – $100,000</div>
+            <small>per employee</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: WAYNE COUNTY ── -->
+    <section class="section" id="wayne-county">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Urban Context</span>
+          <h2>Why Wayne County Is Different</h2>
+          <p class="section-lead">Wayne County represents the largest foster care jurisdiction in Michigan — and its structural differences significantly amplify operational demands beyond statewide averages.</p>
+        </div>
+
+        <div class="wayne-grid">
+          <div class="wayne-factor">
+            <div class="wayne-icon">🏢</div>
+            <h4>Larger Service Networks</h4>
+            <p>Workers frequently coordinate across multiple therapy providers, school districts, medical systems, community agencies, transportation providers, and behavioral health specialists simultaneously.</p>
+          </div>
+          <div class="wayne-factor">
+            <div class="wayne-icon">⚖️</div>
+            <h4>High Court Volume</h4>
+            <p>Wayne County has one of the largest family court systems in the state. High volumes create scheduling delays, extended hearings, additional court prep, and frequent continuances — each requiring updated reports and worker attendance.</p>
+          </div>
+          <div class="wayne-factor">
+            <div class="wayne-icon">🏠</div>
+            <h4>Placement Availability Challenges</h4>
+            <p>Greater placement demand means workers spend additional time locating foster homes, coordinating emergency placements, managing disruptions, and working with relative placements — all increasing documentation demands.</p>
+          </div>
+          <div class="wayne-factor">
+            <div class="wayne-icon">🚗</div>
+            <h4>Transportation Demands</h4>
+            <p>Children may be placed across multiple jurisdictions within the metro region. Workers travel significant distances to conduct visits, attend court, meet parents, and coordinate services — consuming substantial schedule time.</p>
+          </div>
+          <div class="wayne-factor">
+            <div class="wayne-icon">🔀</div>
+            <h4>Higher Case Complexity</h4>
+            <p>Urban cases frequently involve overlapping needs: behavioral health concerns, family system challenges, housing instability, economic hardship, and school transitions — each requiring additional service coordination.</p>
+          </div>
+          <div class="wayne-factor">
+            <div class="wayne-icon">📊</div>
+            <h4>Statewide Policy Gaps</h4>
+            <p>Statewide reforms establish uniform expectations across Michigan — but Wayne County's operational environment involves higher complexity, larger networks, heavier court involvement, and greater travel demands than most jurisdictions.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Wayne County Operational Context</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Structural Factor</th>
+                <th>Operational Impact on Caseworkers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Large foster care population</td><td>Higher concentration of cases within the system</td></tr>
+              <tr><td>High court volume</td><td>Increased preparation and attendance demands</td></tr>
+              <tr><td>Placement shortages</td><td>Additional time spent locating and stabilizing placements</td></tr>
+              <tr><td>Large service networks</td><td>Increased coordination across providers</td></tr>
+              <tr><td>Transportation demands</td><td>Significant travel time between placements and services</td></tr>
+              <tr><td>Complex family systems</td><td>Greater need for service coordination and permanency planning</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: POLICY ── -->
+    <section class="section section--alt" id="policy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Policy Implications &amp; Conclusion</span>
+          <h2>A Path Forward for Workforce Sustainability</h2>
+          <p class="section-lead">Modernizing workload models to reflect current case complexity could better align the decree's goals with the operational realities faced by frontline workers.</p>
+        </div>
+
+        <div class="policy-equation">
+          <div class="policy-pill">Casework</div>
+          <span class="plus">+</span>
+          <div class="policy-pill">Court Responsibilities</div>
+          <span class="plus">+</span>
+          <div class="policy-pill">Compliance Reporting</div>
+          <span class="plus">+</span>
+          <div class="policy-pill">Data Management</div>
+          <span class="equals">=</span>
+          <div class="policy-pill policy-pill--result">Full Modern Workload</div>
+        </div>
+
+        <p class="policy-note">Yet caseload benchmarks measure only the <em>number of children</em> assigned to workers — not the total administrative and coordination burden.</p>
+
+        <h3 class="sub-heading">Recommended System Reforms</h3>
+        <div class="reforms-list">
+          <div class="reform-item">
+            <span class="reform-check">✅</span>
+            <div>
+              <strong>Weighted Caseload Systems</strong>
+              <p>Implement caseload calculations based on case complexity, not just case count. High-complexity cases should carry higher weight in worker assignments.</p>
+            </div>
+          </div>
+          <div class="reform-item">
+            <span class="reform-check">✅</span>
+            <div>
+              <strong>Adjust Caseload Targets</strong>
+              <p>For workers managing high-complexity urban cases, consider reducing targets to 8–10 children to reflect the expanded administrative burden.</p>
+            </div>
+          </div>
+          <div class="reform-item">
+            <span class="reform-check">✅</span>
+            <div>
+              <strong>Expand Support Roles</strong>
+              <p>Add legal support, medical coordination specialists, and placement coordinators to absorb responsibilities that expand beyond direct casework.</p>
+            </div>
+          </div>
+          <div class="reform-item">
+            <span class="reform-check">✅</span>
+            <div>
+              <strong>Streamline Documentation Systems</strong>
+              <p>Integrate KPI tracking directly into case management systems to reduce redundant reporting and time spent in monitoring meetings.</p>
+            </div>
+          </div>
+          <div class="reform-item">
+            <span class="reform-check">✅</span>
+            <div>
+              <strong>Mobile Documentation Tools</strong>
+              <p>Provide tools that allow workers to complete documentation during visits and travel, reducing after-hours administrative burden.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="conclusion-box">
+          <h3>Conclusion</h3>
+          <p>The reforms established under the <em>Dwayne B.</em> consent decree were intended to improve safety and oversight for children in Michigan's foster care system. While these reforms introduced important protections, the mechanisms used to verify compliance have expanded the administrative workload attached to each foster care case.</p>
+          <p>As a result, the practical workload associated with each case may now exceed the assumptions used when the original caseload benchmarks were established. Modernizing workload models to reflect current case complexity and administrative responsibilities could better align the decree's goals with the operational realities faced by frontline foster care workers — ultimately ensuring better outcomes for the children and families they serve.</p>
+        </div>
+
+        <!-- References -->
+        <h3 class="sub-heading" style="margin-top:3rem;">References</h3>
+        <ul class="references-list">
+          <li><a href="https://clearinghouse.net/case/12437/" target="_blank" rel="noopener">Children's Rights. <em>Dwayne B. v. Granholm</em>: Federal Child Welfare Reform Litigation</a></li>
+          <li><a href="https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Inside-MDHHS/Legal/Dwayne-B-v-Whitmer-MISEP-Period-27-Report.pdf" target="_blank" rel="noopener">Michigan MDHHS. <em>Dwayne B. v. Whitmer</em> – MISEP Monitoring Reports</a></li>
+          <li><a href="https://audgen.michigan.gov/wp-content/uploads/2021/06/r431278518-3546.pdf" target="_blank" rel="noopener">Michigan Office of the Auditor General. Child Welfare Caseload Compliance Performance Audit</a></li>
+          <li><a href="https://www.michigan.gov/mdhhs" target="_blank" rel="noopener">Michigan MDHHS. MiSACWIS – Michigan Statewide Automated Child Welfare Information System</a></li>
+          <li><a href="https://www.cwla.org/wp-content/uploads/2019/04/National-2019.pdf" target="_blank" rel="noopener">Child Welfare League of America. Child Welfare Workforce Turnover and Retention Research</a></li>
+          <li><a href="https://www.courts.michigan.gov/4a49d7/siteassets/reports/cws/fcrb/fcrb_ar14.pdf" target="_blank" rel="noopener">Michigan Foster Care Review Board. Annual Report on Foster Care System Performance</a></li>
+          <li><a href="https://www.childwelfare.gov/pubPDFs/case_work_management.pdf" target="_blank" rel="noopener">U.S. DHHS – Child Welfare Information Gateway. Casework Management and Workforce Sustainability</a></li>
+          <li><a href="https://www.casey.org/resources/" target="_blank" rel="noopener">Annie E. Casey Foundation. Child Welfare Workforce Studies and Caseload Management Research</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-avatar">RM</div>
+          <h2>Robert Mitchell</h2>
+          <p class="contact-title">Workforce &amp; Compliance Analyst</p>
+          <p class="contact-desc">Questions, feedback, or collaboration inquiries about this analysis? Reach out directly.</p>
+          <a href="mailto:robmglobal@gmail.com" class="contact-email" id="contact-email-link">
+            <span class="email-icon">✉️</span>
+            robmglobal@gmail.com
+          </a>
+          <div class="contact-divider"></div>
+          <p class="contact-footer">
+            <em>"From Caseloads to Compliance: Operational Effects of the Dwayne B. Consent Decree on Foster Care Casework in Wayne County, Michigan"</em><br>
+            A Workforce and Compliance Analysis — Created by Robert Mitchell
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span>⚖️ From Caseloads to Compliance</span>
+          <span class="footer-sub">A Workforce &amp; Compliance Analysis</span>
+        </div>
+        <div class="footer-info">
+          <span>Created by <strong>Robert Mitchell</strong></span>
+          <a href="mailto:robmglobal@gmail.com">robmglobal@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Robert Mitchell. Analysis based on public federal and state records. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
